@@ -84,6 +84,9 @@
 * [Hunting intent-based Android security vulnerabilities with Snyk Code (part 2/3)](https://snyk.io/blog/hunting-intent-based-android-security-vulnerabilities-with-snyk-code/)
 * [Mitigating and remediating intent-based Android security vulnerabilities (part 3/3)](https://snyk.io/blog/mitigating-remediating-intent-based-android-security-vulnerabilities/)
 * [Strengthening Android Security: Mitigating Banking Trojan Threats](https://debugactiveprocess.medium.com/strengthening-android-security-mitigating-banking-trojan-threats-fe94ae9e2f02)
+* [Android Deep Link issues and WebView Exploitation](https://www.8ksec.io/android-deeplink-and-webview-exploitation-8ksec-blogs/)
+* [Android SELinux Internals Part 1](https://www.8ksec.io/android-selinux-internals-part-i-8ksec-blogs/)
+* [Rooting an Android Emulator for Mobile Security Testing](https://www.8ksec.io/rooting-an-android-emulator-for-mobile-security-testing/)
 
 # How To's
 
