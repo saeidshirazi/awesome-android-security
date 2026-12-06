@@ -148,6 +148,7 @@
 * [Defeat Java packers via Frida instrumentation](https://github.com/enovella/fridroid-unpacker)
 * [quark-engine - An Obfuscation-Neglect Android Malware Scoring System](https://github.com/quark-engine/quark-engine)
 * [DeGuard:Statistical Deobfuscation for Android](http://apk-deguard.com/)
+* [CISA KEV and NVD CVE MCP - Zero-key MCP server for querying CISA Known Exploited Vulnerabilities and NVD CVE records](https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp)
 * [jadx - Dex to Java decompiler](https://github.com/skylot/jadx/releases)
 * [Amandroid – A Static Analysis Framework](http://pag.arguslab.org/argus-saf)
 * [Androwarn – Yet Another Static Code Analyzer](https://github.com/maaaaz/androwarn/)
