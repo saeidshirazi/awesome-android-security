@@ -222,6 +222,7 @@
 * [Jotti's malware scan](https://virusscan.jotti.org/)
 * [kaspersky scanner](https://opentip.kaspersky.com/)
 * [Hudson Rock](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools)
+* [Scanify](https://scanify.to/file-scanner)
 
 #### Online APK Decompiler
 * [Android APK Decompiler](http://www.decompileandroid.com/)
