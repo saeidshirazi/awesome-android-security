@@ -84,6 +84,7 @@
 * [Hunting intent-based Android security vulnerabilities with Snyk Code (part 2/3)](https://snyk.io/blog/hunting-intent-based-android-security-vulnerabilities-with-snyk-code/)
 * [Mitigating and remediating intent-based Android security vulnerabilities (part 3/3)](https://snyk.io/blog/mitigating-remediating-intent-based-android-security-vulnerabilities/)
 * [Strengthening Android Security: Mitigating Banking Trojan Threats](https://debugactiveprocess.medium.com/strengthening-android-security-mitigating-banking-trojan-threats-fe94ae9e2f02)
+* [OWASP Mobile Top 10 (2024): every risk and its fix, with Android and iOS notes](https://hackiteasy.com/2026/12/owasp-mobile-top-10.html)
 
 # How To's
 
